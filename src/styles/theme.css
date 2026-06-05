@@ -1,0 +1,89 @@
+:root {
+  --brand-green: #84e296;
+  --brand-black: #001514;
+  --brand-green-dark: #5fc975;
+  --brand-green-light: #b8f0c4;
+}
+
+body {
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  color: var(--brand-black);
+  background-color: #f8faf9;
+}
+
+.btn-brand {
+  background-color: var(--brand-green);
+  border-color: var(--brand-green);
+  color: var(--brand-black);
+  font-weight: 600;
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+  background-color: var(--brand-green-dark);
+  border-color: var(--brand-green-dark);
+  color: var(--brand-black);
+}
+
+.btn-outline-brand {
+  border-color: var(--brand-green);
+  color: var(--brand-green);
+  font-weight: 600;
+}
+
+.btn-outline-brand:hover,
+.btn-outline-brand:focus {
+  background-color: var(--brand-green);
+  border-color: var(--brand-green);
+  color: var(--brand-black);
+}
+
+.bg-brand-dark {
+  background-color: var(--brand-black);
+}
+
+.text-brand-green {
+  color: var(--brand-green);
+}
+
+.badge-brand {
+  background-color: var(--brand-green-light);
+  color: var(--brand-black);
+}
+
+.site-header {
+  background-color: var(--brand-black);
+  border-bottom: 2px solid var(--brand-green);
+}
+
+.site-header .navbar-brand {
+  color: var(--brand-green);
+  font-weight: 700;
+  font-size: 1.35rem;
+}
+
+.site-header .nav-link {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.site-header .nav-link:hover,
+.site-header .nav-link.active {
+  color: var(--brand-green);
+}
+
+.site-footer {
+  background-color: var(--brand-black);
+  color: rgba(255, 255, 255, 0.7);
+  border-top: 2px solid var(--brand-green);
+}
+
+.form-check-input:checked {
+  background-color: var(--brand-green);
+  border-color: var(--brand-green);
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--brand-green);
+  box-shadow: 0 0 0 0.25rem rgba(132, 226, 150, 0.35);
+}
